@@ -29,7 +29,7 @@ def get_manifest(uuid: UUID) -> dict:
 
 # Returns a list of values in the manifest's metadata object for the given field
 # Default "en" language for now, can add filters for language later
-@app.get("/manifests/{uuid}/metadata-field/{field_name}")
+@app.get("/manifests/{uuid}/metadata-field/{field_name:path}")
 def get_manifest_metadata_field(uuid: UUID, field_name: str) -> dict:
     return {
         "metadata-field": field_name,

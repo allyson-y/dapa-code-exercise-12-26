@@ -122,3 +122,10 @@ $ docker compose up --build --watch
 ```
 
 Your app should be available at `http://localhost:8000`
+
+
+## Questions
+How large will the manifest responses be? If they get too large, we could cap it
+Cacheing for manifests that are looked at frequently?
+Custom error for field not found
+Would there be labels with the same words like "Resource Type" and "Division Type"? What exactly is this API used for? Public facing (should handle different word variations like no "S") or for internal developers (should be more precise like "resource-type" instead of "resource", "resources", "type", "types)
