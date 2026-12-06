@@ -7,7 +7,7 @@ logger = logging.getLogger(__name__)
 def normalize(text: str) -> list[str]:
     return [word.removesuffix("s") for word in re.findall(r"[a-z0-9]+", text.lower())]
 
-# Decode list of HTML strings
+# Decode list of HTML strings later
 def decode_html(html_list: list[str]) -> list[str]:
     return html_list
 
