@@ -126,9 +126,15 @@ Your app should be available at `http://localhost:8000`
 
 ## Questions
 How large will the manifest responses be? If they get too large, we could cap it
+
 Caching for manifests that are looked at frequently?
+
 Custom error for field not found
+
 Would there be labels with the same words like "Resource Type" and "Division Type"? What exactly is this API used for? Public facing (should handle different word variations like no "S") or for internal developers (should be more precise like "resource-type" instead of "resource", "resources", "type", "types)
+
 Also for field matching, we could add words in different orders like a "origin dates" query. And some plurals don't make sense to just remove the "s" like "categorories"
+
 Unit tests in the future
+
 If these metadata are set, coudl just tag them with querying fields as well, so then we don't have to recompute them every time we open a manifest
