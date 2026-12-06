@@ -1,4 +1,6 @@
-import re
+import logging
+
+logger = logging.getLogger(__name__)
 
 # Check if field name matches label
 def field_label_check(field_name: str, label: str) -> bool:
